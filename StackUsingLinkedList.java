@@ -1,18 +1,18 @@
-class Node {
+class StackNode {
     int data;
-    Node prev;
+    StackNode prev;
 
-    Node(int data) {
+    StackNode(int data) {
         this.data = data;
         this.prev = null;
     }
 }
 public class StackUsingLinkedList {
-    static Node top;
+    static StackNode top;
     static int size = 0;
 
     public static void push(int data) {
-        Node newNode = new Node(data);
+        StackNode newNode = new StackNode(data);
         newNode.prev = top;
         top = newNode;
         size++;
@@ -32,7 +32,7 @@ public class StackUsingLinkedList {
             System.out.println("Stack is empty");
             return;
         }
-        Node currNode = top;
+        StackNode currNode = top;
         System.out.println("----------");
         while(currNode!=null) {
             System.out.println(currNode.data);

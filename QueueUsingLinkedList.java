@@ -1,18 +1,18 @@
-class Node {
+class QueueNode {
     int data;
-    Node next;
+    QueueNode next;
 
-    Node(int data) {
+    QueueNode(int data) {
         this.data = data;
         this.next = null;
     }
 }
 public class QueueUsingLinkedList {
-    static Node front, rear;
+    static QueueNode front, rear;
     static int size = 0;
 
     public static void enqueue(int data) {
-        Node newNode = new Node(data);
+        QueueNode newNode = new QueueNode(data);
         if(size==0) {
             front = newNode;
             rear = newNode;
@@ -41,7 +41,7 @@ public class QueueUsingLinkedList {
             System.out.println("Queue is empty");
             return;
         }
-        Node currNode = front;
+        QueueNode currNode = front;
         System.out.println("----------");
         while(currNode!=rear.next) {
             System.out.println(currNode.data);
